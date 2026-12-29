@@ -1,10 +1,4 @@
-
-
-
-  push:
-      - main
 name: Wisecow CI/CD
-
 on:
   push:
     branches:
