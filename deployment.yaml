@@ -15,8 +15,9 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: wisecow:latest
-          imagePullPolicy: IfNotPresent
+image: ghcr.io/sabithauma09/wisecow:latest
+imagePullPolicy: Always
+
           ports:
             - containerPort: 4499
               protocol: TCP
