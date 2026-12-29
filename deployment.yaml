@@ -1,4 +1,3 @@
-
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -15,9 +14,8 @@ spec:
     spec:
       containers:
         - name: wisecow
-image: ghcr.io/sabithauma09/wisecow:latest
-imagePullPolicy: Always
-
+          image: ghcr.io/sabithauma09/wisecow:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 4499
               protocol: TCP
